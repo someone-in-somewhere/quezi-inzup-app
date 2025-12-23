@@ -90,6 +90,8 @@ Orders (200 records)
 
 ### 1. Build và Install
 
+> 💡 **Cài đặt trên điện thoại?** Xem hướng dẫn chi tiết tại [MOBILE_INSTALL.md](MOBILE_INSTALL.md)
+
 ```bash
 # Clone hoặc copy project
 cd QueryInLoopTestApp
@@ -412,6 +414,14 @@ Edit `tracing/TracingHelper.kt` để customize trace names và counters.
 
 ## 📖 Related Documentation
 
+### Project Documentation
+- 📱 [MOBILE_INSTALL.md](MOBILE_INSTALL.md) - Hướng dẫn cài đặt trên điện thoại
+- 🚀 [QUICKSTART.md](QUICKSTART.md) - Quick start guide
+- 📊 [ANALYSIS_GUIDE.md](ANALYSIS_GUIDE.md) - Perfetto analysis guide
+- 📋 [CHECKLIST.md](CHECKLIST.md) - Testing checklist
+- 🎯 [TEST_SCENARIOS.md](TEST_SCENARIOS.md) - Detailed test scenarios
+
+### External Resources
 - [Perfetto Documentation](https://perfetto.dev/docs/)
 - [Android Tracing](https://developer.android.com/topic/performance/tracing)
 - [Room Database](https://developer.android.com/training/data-storage/room)
